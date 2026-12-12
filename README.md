@@ -32,6 +32,14 @@ No installation, Node.js, or extra runtimes are required.
    - Press `Ctrl+Shift+Y` to toggle your microphone on or off.
    - Click **Snap** (or press `Ctrl+Shift+S`) to queue one or more screenshots.
    - Click **Answer Latest** (or press `Ctrl+Shift+A`) to get a bulleted AI answer using the live transcript, queued screenshots, and your resume/role context.
+  
+  ### Where to Get API Keys
+
+- **Deepgram (Required for live Speech-to-Text):** [console.deepgram.com](https://console.deepgram.com/) → Create a project and generate an API key *(new accounts include free starter credits)*.
+- **Google Gemini (Free Tier Available):** [aistudio.google.com/apikey](https://aistudio.google.com/apikey) → **Create API key**.
+  - **Free-tier models:** `gemini-3.5-flash-lite`, `gemini-3.1-flash-lite`, `gemini-2.5-flash`, and `gemini-2.0-flash` are available on the Google AI Studio free tier (subject to rate limits; note that free-tier prompts may be used by Google to improve its products).
+- **OpenAI:** [platform.openai.com/api-keys](https://platform.openai.com/api-keys) → **Create new secret key** *(pay-as-you-go API credits required)*.
+- **Anthropic (Claude):** [console.anthropic.com/settings/keys](https://console.anthropic.com/settings/keys) → **Create Key** *(pay-as-you-go API credits required)*.
 
 ### Default Keyboard Shortcuts (All Customizable in Settings)
 
